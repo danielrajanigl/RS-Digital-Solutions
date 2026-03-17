@@ -1,0 +1,204 @@
+{
+  "nav": {
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "testimonials": "References",
+    "contact": "Contact",
+    "cta": "Start Project",
+    "leistungen": "Services",
+    "guides": "Guides"
+  },
+  "hero": {
+    "eyebrow": "Web Design & Digital Strategy",
+    "headline": "Websites that\ninspire.",
+    "subline": "We craft digital experiences that bring your brand to life – with meticulous attention to detail and measurable results.",
+    "cta_primary": "Start Your Project",
+    "cta_secondary": "View Portfolio",
+    "scroll_hint": "Scroll",
+    "badge_projects": "Projects",
+    "badge_years": "Years Experience",
+    "badge_clients": "Happy Clients"
+  },
+  "services": {
+    "label": "Services",
+    "headline": "What we do for you",
+    "subline": "From initial idea to finished product – we guide you through the entire digital transformation process.",
+    "items": [
+      {
+        "icon": "Layers",
+        "title": "Web Design & Development",
+        "desc": "Custom websites and web apps built with modern technologies. Performance-optimized, accessible, and GDPR-compliant.",
+        "tags": ["Next.js", "React", "Tailwind"]
+      },
+      {
+        "icon": "TrendingUp",
+        "title": "SEO & Digital Marketing",
+        "desc": "More visibility, more inquiries. We sustainably position your business in search results.",
+        "tags": ["SEO", "Google Ads", "Analytics"]
+      },
+      {
+        "icon": "Palette",
+        "title": "Brand Design & Identity",
+        "desc": "Logo, colors, typography – we develop a consistent brand identity that stays in memory.",
+        "tags": ["Branding", "Logo", "Design System"]
+      },
+      {
+        "icon": "ShoppingBag",
+        "title": "E-Commerce",
+        "desc": "Online shops that convert. From product presentation to checkout – thoughtful and user-friendly.",
+        "tags": ["Shopify", "WooCommerce", "Medusa"]
+      },
+      {
+        "icon": "BarChart2",
+        "title": "Analytics & Reporting",
+        "desc": "Data-driven decisions through clear dashboards. We show you what really works.",
+        "tags": ["GA4", "Looker Studio", "Reporting"]
+      },
+      {
+        "icon": "Zap",
+        "title": "Performance & Hosting",
+        "desc": "Fast load times, reliable hosting, regular backups. Your website runs – always.",
+        "tags": ["Lighthouse 90+", "CDN", "SSL"]
+      }
+    ]
+  },
+  "portfolio": {
+    "label": "Portfolio",
+    "headline": "Our Work",
+    "subline": "Every project tells a story. Here are some of our favorites.",
+    "filter_all": "All",
+    "filter_web": "Web",
+    "filter_brand": "Brand",
+    "filter_shop": "Shop",
+    "view_project": "View Project",
+    "view_all": "All Projects"
+  },
+  "testimonials": {
+    "label": "References",
+    "headline": "What clients say",
+    "subline": "Real words from real clients – unedited."
+  },
+  "about": {
+    "label": "About Us",
+    "headline": "The people behind the brand",
+    "subline": "We're a small, passionate team from Stuttgart – with high standards for quality, honesty, and long-term partnerships.",
+    "values": [
+      { "title": "Quality", "desc": "No template thinking. Every project is rethought from scratch." },
+      { "title": "Transparency", "desc": "Clear communication, realistic quotes, no nasty surprises." },
+      { "title": "Partnership", "desc": "We think long-term. Your success is our success." }
+    ]
+  },
+  "faq": {
+    "label": "FAQ",
+    "headline": "Common Questions",
+    "items": [
+      {
+        "q": "What does a professional website cost?",
+        "a": "Our projects start from €1,500 for simple websites. The exact price depends on scope, features, and design complexity. We always create an individual quote – free and non-binding."
+      },
+      {
+        "q": "How long does development take?",
+        "a": "A standard website is ready in 3–6 weeks. More complex projects with e-commerce or special features can take 8–12 weeks. We always communicate clearly about timelines."
+      },
+      {
+        "q": "Can I edit my website myself later?",
+        "a": "Yes! We build your website so you can manage texts, images, and content yourself – either through a CMS or directly in the code, depending on your preferences."
+      },
+      {
+        "q": "Do you handle hosting too?",
+        "a": "Yes, we offer full-service hosting on high-performance servers. Including SSL, regular backups, updates, and technical support – so you can focus on your business."
+      },
+      {
+        "q": "Is the website GDPR-compliant?",
+        "a": "Absolutely. All our websites include imprint, privacy policy, cookie consent, and GDPR-compliant contact form. For businesses in Germany or Austria, this is mandatory – and with us, it's standard."
+      }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "headline": "Ready for your\nnext project?",
+    "subline": "Tell us about your idea. We'll get back to you within 24 hours.",
+    "name": "Your Name",
+    "email": "Email Address",
+    "service": "Desired Service",
+    "service_placeholder": "Please select...",
+    "budget": "Budget (optional)",
+    "message": "Your Message",
+    "message_placeholder": "Briefly describe your project or inquiry...",
+    "privacy": "I have read and agree to the privacy policy.",
+    "submit": "Send Message",
+    "submitting": "Sending...",
+    "success_title": "Thank you!",
+    "success_msg": "Your message has been received. We'll get back to you within 24 hours.",
+    "error_msg": "Something went wrong. Please try again.",
+    "services": ["Web Design & Development", "SEO & Marketing", "Brand Design", "E-Commerce", "Maintenance & Hosting", "Other"]
+  },
+  "footer": {
+    "tagline": "Digital experiences that inspire.",
+    "nav_label": "Navigation",
+    "legal_label": "Legal",
+    "impressum": "Legal Notice",
+    "datenschutz": "Privacy Policy",
+    "cookies": "Cookie Settings",
+    "copyright": "© 2025 RS Creative Webdesign. All rights reserved."
+  },
+  "leistungen": {
+    "title": "Our Services",
+    "subtitle": "Digital Solutions for Your Business",
+    "overview": "All Services",
+    "cta": "Book a Free Consultation",
+    "ctaCity": "Free Consultation — we come to you in {city}",
+    "pricing": "Pricing & Packages",
+    "process": "Our Process",
+    "faq": "FAQ",
+    "inYourCity": "In Your City",
+    "nearYou": "Also Nearby",
+    "distance": "{km} km away",
+    "services": {
+      "webdesign": "Web Design & Development",
+      "seo": "SEO & Search Engine Optimization",
+      "branding": "Logo & Brand Design",
+      "social-media": "Social Media Marketing",
+      "marketing": "Online Marketing",
+      "ki-loesungen": "AI Solutions & Automation",
+      "gastronomie": "Digital Agency for Restaurants"
+    }
+  },
+  "guides": {
+    "title": "Guides & Resources",
+    "subtitle": "Practical Knowledge for Your Digital Business",
+    "readMore": "Read More",
+    "relatedGuides": "Related Guides",
+    "categories": {
+      "all": "All",
+      "gastro": "Restaurants",
+      "webdesign": "Web Design",
+      "seo": "SEO",
+      "branding": "Branding",
+      "social-media": "Social Media",
+      "ki": "AI & Digitalization",
+      "marketing": "Marketing"
+    }
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "leistungen": "Services",
+    "guides": "Guides"
+  },
+  "cookie": {
+    "title": "Cookie Settings",
+    "desc": "We use cookies to provide you with the best possible experience. Some are necessary, others help us improve our website.",
+    "necessary": "Necessary",
+    "necessary_desc": "Basic website functions. Always active.",
+    "analytics": "Statistics",
+    "analytics_desc": "Anonymized usage analytics.",
+    "marketing": "Marketing",
+    "marketing_desc": "Personalized content and advertising.",
+    "reject_all": "Necessary Only",
+    "save": "Save Selection",
+    "accept_all": "Accept All",
+    "privacy_link": "Privacy Policy",
+    "impressum_link": "Legal Notice"
+  }
+}

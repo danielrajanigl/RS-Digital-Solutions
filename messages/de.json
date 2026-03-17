@@ -1,0 +1,204 @@
+{
+  "nav": {
+    "services": "Leistungen",
+    "portfolio": "Portfolio",
+    "about": "Über uns",
+    "testimonials": "Referenzen",
+    "contact": "Kontakt",
+    "cta": "Projekt starten",
+    "leistungen": "Leistungen",
+    "guides": "Guides"
+  },
+  "hero": {
+    "eyebrow": "Webdesign & Digitale Strategie",
+    "headline": "Websites, die\nbegeistern.",
+    "subline": "Wir gestalten digitale Erlebnisse, die Ihre Marke zum Leben erwecken – mit Liebe zum Detail und messbaren Ergebnissen.",
+    "cta_primary": "Projekt starten",
+    "cta_secondary": "Portfolio ansehen",
+    "scroll_hint": "Scrollen",
+    "badge_projects": "Projekte",
+    "badge_years": "Jahre Erfahrung",
+    "badge_clients": "Zufriedene Kunden"
+  },
+  "services": {
+    "label": "Leistungen",
+    "headline": "Was wir für Sie tun",
+    "subline": "Von der ersten Idee bis zum fertigen Produkt – wir begleiten Sie durch den gesamten digitalen Transformationsprozess.",
+    "items": [
+      {
+        "icon": "Layers",
+        "title": "Webdesign & Entwicklung",
+        "desc": "Maßgeschneiderte Websites und Web-Apps mit modernsten Technologien. Performance-optimiert, barrierefrei und DSGVO-konform.",
+        "tags": ["Next.js", "React", "Tailwind"]
+      },
+      {
+        "icon": "TrendingUp",
+        "title": "SEO & Digital Marketing",
+        "desc": "Mehr Sichtbarkeit, mehr Anfragen. Wir positionieren Ihr Unternehmen nachhaltig in den Suchergebnissen.",
+        "tags": ["SEO", "Google Ads", "Analytics"]
+      },
+      {
+        "icon": "Palette",
+        "title": "Brand Design & Identity",
+        "desc": "Logo, Farben, Typografie – wir entwickeln eine konsistente Markenidentität, die in Erinnerung bleibt.",
+        "tags": ["Branding", "Logo", "Design System"]
+      },
+      {
+        "icon": "ShoppingBag",
+        "title": "E-Commerce",
+        "desc": "Online-Shops, die konvertieren. Von der Produktpräsentation bis zum Checkout – durchdacht und nutzerfreundlich.",
+        "tags": ["Shopify", "WooCommerce", "Medusa"]
+      },
+      {
+        "icon": "BarChart2",
+        "title": "Analytics & Reporting",
+        "desc": "Datenbasierte Entscheidungen dank klarer Dashboards. Wir zeigen Ihnen, was wirklich funktioniert.",
+        "tags": ["GA4", "Looker Studio", "Reporting"]
+      },
+      {
+        "icon": "Zap",
+        "title": "Performance & Hosting",
+        "desc": "Schnelle Ladezeiten, zuverlässiges Hosting, regelmäßige Backups. Ihre Website läuft – immer.",
+        "tags": ["Lighthouse 90+", "CDN", "SSL"]
+      }
+    ]
+  },
+  "portfolio": {
+    "label": "Portfolio",
+    "headline": "Unsere Arbeit",
+    "subline": "Jedes Projekt erzählt eine Geschichte. Hier sind einige unserer liebsten.",
+    "filter_all": "Alle",
+    "filter_web": "Web",
+    "filter_brand": "Brand",
+    "filter_shop": "Shop",
+    "view_project": "Projekt ansehen",
+    "view_all": "Alle Projekte"
+  },
+  "testimonials": {
+    "label": "Referenzen",
+    "headline": "Was Kunden sagen",
+    "subline": "Echte Worte echter Kunden – ungekürzt."
+  },
+  "about": {
+    "label": "Über uns",
+    "headline": "Menschen hinter der Marke",
+    "subline": "Wir sind ein kleines, leidenschaftliches Team aus Stuttgart – mit großem Anspruch an Qualität, Ehrlichkeit und langfristige Partnerschaften.",
+    "values": [
+      { "title": "Qualität", "desc": "Kein Template-Denken. Jedes Projekt wird von Grund auf neu gedacht." },
+      { "title": "Transparenz", "desc": "Klare Kommunikation, realistische Angebote, keine bösen Überraschungen." },
+      { "title": "Partnerschaft", "desc": "Wir denken langfristig. Ihre Erfolge sind unsere Erfolge." }
+    ]
+  },
+  "faq": {
+    "label": "FAQ",
+    "headline": "Häufige Fragen",
+    "items": [
+      {
+        "q": "Was kostet eine professionelle Website?",
+        "a": "Unsere Projekte starten ab €1.500 für einfache Websites. Der genaue Preis hängt von Umfang, Funktionen und Design-Komplexität ab. Wir erstellen immer ein individuelles Angebot – kostenlos und unverbindlich."
+      },
+      {
+        "q": "Wie lange dauert die Entwicklung?",
+        "a": "Eine Standard-Website ist in 3–6 Wochen fertig. Komplexere Projekte mit E-Commerce oder besonderen Funktionen können 8–12 Wochen in Anspruch nehmen. Wir kommunizieren immer klar über Timelines."
+      },
+      {
+        "q": "Kann ich meine Website später selbst bearbeiten?",
+        "a": "Ja! Wir bauen Ihre Website so, dass Sie Texte, Bilder und Inhalte selbst pflegen können – entweder über ein CMS oder direkt im Code, je nach Ihren Wünschen."
+      },
+      {
+        "q": "Kümmert ihr euch auch um Hosting?",
+        "a": "Ja, wir bieten Full-Service-Hosting auf leistungsstarken Servern an. Inkl. SSL, regelmäßige Backups, Updates und technischem Support – damit Sie sich auf Ihr Business konzentrieren können."
+      },
+      {
+        "q": "Ist die Website DSGVO-konform?",
+        "a": "Selbstverständlich. Alle unsere Websites beinhalten Impressum, Datenschutzerklärung, Cookie-Consent und DSGVO-konformes Kontaktformular. Für Ihr Unternehmen in Deutschland oder Österreich ist das Pflicht – und bei uns Standard."
+      }
+    ]
+  },
+  "contact": {
+    "label": "Kontakt",
+    "headline": "Bereit für Ihr\nnächstes Projekt?",
+    "subline": "Erzählen Sie uns von Ihrer Idee. Wir melden uns innerhalb von 24 Stunden.",
+    "name": "Ihr Name",
+    "email": "E-Mail-Adresse",
+    "service": "Gewünschte Leistung",
+    "service_placeholder": "Bitte wählen...",
+    "budget": "Budget (optional)",
+    "message": "Ihre Nachricht",
+    "message_placeholder": "Beschreiben Sie kurz Ihr Projekt oder Ihre Anfrage...",
+    "privacy": "Ich habe die Datenschutzerklärung gelesen und bin einverstanden.",
+    "submit": "Nachricht senden",
+    "submitting": "Wird gesendet...",
+    "success_title": "Vielen Dank!",
+    "success_msg": "Ihre Nachricht ist bei uns angekommen. Wir melden uns innerhalb von 24 Stunden.",
+    "error_msg": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+    "services": ["Webdesign & Entwicklung", "SEO & Marketing", "Brand Design", "E-Commerce", "Wartung & Hosting", "Sonstiges"]
+  },
+  "footer": {
+    "tagline": "Digitale Erlebnisse, die begeistern.",
+    "nav_label": "Navigation",
+    "legal_label": "Rechtliches",
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutz",
+    "cookies": "Cookie-Einstellungen",
+    "copyright": "© 2025 RS Creative Webdesign. Alle Rechte vorbehalten."
+  },
+  "leistungen": {
+    "title": "Unsere Leistungen",
+    "subtitle": "Digitale Lösungen für Ihr Unternehmen",
+    "overview": "Alle Leistungen",
+    "cta": "Kostenloses Erstgespräch vereinbaren",
+    "ctaCity": "Kostenloses Erstgespräch — wir kommen zu Ihnen nach {city}",
+    "pricing": "Preise & Pakete",
+    "process": "Unser Prozess",
+    "faq": "Häufige Fragen",
+    "inYourCity": "In Ihrer Stadt",
+    "nearYou": "Auch in Ihrer Nähe",
+    "distance": "{km} km entfernt",
+    "services": {
+      "webdesign": "Webdesign & Entwicklung",
+      "seo": "SEO & Suchmaschinenoptimierung",
+      "branding": "Logo & Brand Design",
+      "social-media": "Social Media Marketing",
+      "marketing": "Online Marketing",
+      "ki-loesungen": "KI-Lösungen & Automatisierung",
+      "gastronomie": "Digitalagentur für Gastronomie"
+    }
+  },
+  "guides": {
+    "title": "Guides & Ratgeber",
+    "subtitle": "Praxiswissen für Ihr digitales Business",
+    "readMore": "Weiterlesen",
+    "relatedGuides": "Weitere Ratgeber",
+    "categories": {
+      "all": "Alle",
+      "gastro": "Gastronomie",
+      "webdesign": "Webdesign",
+      "seo": "SEO",
+      "branding": "Branding",
+      "social-media": "Social Media",
+      "ki": "KI & Digitalisierung",
+      "marketing": "Marketing"
+    }
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "leistungen": "Leistungen",
+    "guides": "Guides"
+  },
+  "cookie": {
+    "title": "Cookie-Einstellungen",
+    "desc": "Wir verwenden Cookies, um Ihnen die bestmögliche Erfahrung zu bieten. Einige sind notwendig, andere helfen uns, unsere Website zu verbessern.",
+    "necessary": "Notwendig",
+    "necessary_desc": "Grundfunktionen der Website. Immer aktiv.",
+    "analytics": "Statistik",
+    "analytics_desc": "Anonymisierte Nutzungsanalyse.",
+    "marketing": "Marketing",
+    "marketing_desc": "Personalisierte Inhalte und Werbung.",
+    "reject_all": "Nur Notwendige",
+    "save": "Auswahl speichern",
+    "accept_all": "Alle akzeptieren",
+    "privacy_link": "Datenschutz",
+    "impressum_link": "Impressum"
+  }
+}
